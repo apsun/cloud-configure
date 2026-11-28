@@ -19,6 +19,11 @@
       - 'octopi'
       - 'bastet'
       - 'kokomi'
+      - 'raspberrypi5b-yosemite'
+      - 'raspberrypi5b-yellowstone'
+      - 'raspberrypi5b-zion'
+      - 'raspberrypi5b-olympic'
+      - 'raspberrypi5b-grandcanyon'
 
   tasks:
     - name: 'install packages'
