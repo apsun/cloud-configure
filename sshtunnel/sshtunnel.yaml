@@ -4,6 +4,9 @@
   vars:
     authorized_key_names:
       - andrew@raspberrypi3b-china
+      - root@azuki
+      - root@azuki2
+      - root@cudy23df
 
   tasks:
     - name: 'create sshtunnel group'
