@@ -7,6 +7,7 @@
       - root@azuki
       - root@azuki2
       - root@cudy23df
+      - root@cudy1eb9
 
   tasks:
     - name: 'create sshtunnel group'
