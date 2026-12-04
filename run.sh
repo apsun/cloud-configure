@@ -73,7 +73,7 @@ _ansible() {
             --arg hostname "${VAR_HOSTNAME}" \
             --arg domain_name "${VAR_DOMAIN_NAME}" \
             --argjson enable_ssl "${VAR_ENABLE_SSL}"
-        )"
+        )" \
         "${@:2}"
 }
 
