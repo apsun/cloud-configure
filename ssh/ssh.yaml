@@ -1,5 +1,6 @@
 - name: 'configure ssh'
   hosts: all
+  gather_facts: false
   vars:
     authorized_key_names:
       - andrew@sachiko

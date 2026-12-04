@@ -1,7 +1,7 @@
 - name: 'configure nginx'
   hosts: all
   become: true
-  gather_facts: true
+  gather_facts: false
   vars:
     enable_ssl: true
 

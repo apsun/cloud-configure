@@ -1,5 +1,6 @@
 - name: 'configure dotfiles'
   hosts: all
+  gather_facts: false
   tasks:
     - name: 'install rsync'
       become: true

@@ -1,6 +1,7 @@
 - name: 'configure gastrak'
   hosts: all
   become: true
+  gather_facts: false
   tasks:
     - name: 'install packages'
       ansible.builtin.apt:

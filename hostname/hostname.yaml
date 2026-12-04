@@ -1,6 +1,7 @@
 - name: 'configure hostname'
   hosts: all
   become: true
+  gather_facts: false
   tasks:
     - name: 'update cloud-init config'
       register: cloud_cfg

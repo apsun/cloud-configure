@@ -1,6 +1,7 @@
 - name: 'configure fish'
   hosts: all
   become: true
+  gather_facts: false
   tasks:
     - name: 'install go'
       ansible.builtin.apt:

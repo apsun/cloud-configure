@@ -1,6 +1,7 @@
 - name: 'configure ssh tunnel user'
   hosts: all
   become: true
+  gather_facts: false
   vars:
     authorized_key_names:
       - andrew@raspberrypi3b-china

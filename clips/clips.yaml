@@ -1,6 +1,7 @@
 - name: 'configure clips'
   hosts: all
   become: true
+  gather_facts: false
   tasks:
     - name: 'install cherrypy'
       ansible.builtin.apt:
